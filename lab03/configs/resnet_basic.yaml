@@ -1,0 +1,29 @@
+experiment: resnet_basic
+seed: 42
+data_dir: data
+split_file: outputs/split_seed42.json
+output_dir: outputs/runs
+val_size: 0.2
+
+model:
+  name: resnet18
+  pretrained: true
+  num_classes: 10
+
+training:
+  epochs: 60
+  batch_size: 128
+  num_workers: 4
+  amp: true
+  strong_aug: false
+  label_smoothing: 0.0
+  optimizer: adamw
+  lr_backbone: 0.0001
+  lr_head: 0.001
+  weight_decay: 0.05
+  weight_decay_head: 0.05
+  warmup_epochs: 2
+  eta_min: 0.000001
+  early_stopping_patience: 8
+  early_stopping_min_delta: 0.0001
+  grad_clip: 1.0

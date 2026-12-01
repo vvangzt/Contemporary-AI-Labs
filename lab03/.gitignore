@@ -1,0 +1,12 @@
+# Local data and training artifacts
+data/
+outputs/
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Report rendering intermediates
+report/pages/

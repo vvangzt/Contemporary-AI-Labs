@@ -1,0 +1,44 @@
+[
+  {
+    "experiment": "pilot_deep",
+    "model": "small_cnn",
+    "parameters": 4692426,
+    "best_epoch": 57,
+    "epochs_completed": 60,
+    "best_val_accuracy": 0.9209,
+    "elapsed": "8m32s",
+    "strong_aug": false,
+    "label_smoothing": 0.0,
+    "val_acc_epoch_20": 0.896,
+    "val_acc_epoch_40": 0.911,
+    "val_acc_epoch_60": 0.9198
+  },
+  {
+    "experiment": "pilot_light",
+    "model": "small_cnn",
+    "parameters": 288746,
+    "best_epoch": 59,
+    "epochs_completed": 60,
+    "best_val_accuracy": 0.8792,
+    "elapsed": "5m26s",
+    "strong_aug": false,
+    "label_smoothing": 0.0,
+    "val_acc_epoch_20": 0.8168,
+    "val_acc_epoch_40": 0.8676,
+    "val_acc_epoch_60": 0.8787
+  },
+  {
+    "experiment": "pilot_standard",
+    "model": "small_cnn",
+    "parameters": 1148874,
+    "best_epoch": 56,
+    "epochs_completed": 60,
+    "best_val_accuracy": 0.9107,
+    "elapsed": "7m04s",
+    "strong_aug": false,
+    "label_smoothing": 0.0,
+    "val_acc_epoch_20": 0.8645,
+    "val_acc_epoch_40": 0.8989,
+    "val_acc_epoch_60": 0.9101
+  }
+]
